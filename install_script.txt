@@ -1,0 +1,4 @@
+uv pip install tensorflow==2.15.0 intel-extension-for-tensorflow[xpu]==2.15.0.1 
+uv pip freeze > constraints.txt
+uv pip install -c constraints.txt tensorflow-model-optimization keras-tuner ai-edge-model-explorer
+uv pip install -c constraints.txt gdown
