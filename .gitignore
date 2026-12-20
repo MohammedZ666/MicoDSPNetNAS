@@ -1,4 +1,7 @@
 .ipynb_checkpoints/
 .venv/
 my_dir/
-
+*.zip
+Final_Split
+hyper_microdspnet
+saved
