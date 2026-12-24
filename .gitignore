@@ -3,5 +3,5 @@
 my_dir/
 *.zip
 Final_Split
-hyper_microdspnet
-saved
+hyper_microdspnet_*
+tflite
